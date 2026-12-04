@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "subject": "Python",
+    "title": "Complete JSON file handling practice",
+    "due_date": "",
+    "priority": "High",
+    "completed": true,
+    "created_at": "2026-12-04 16:41"
+  }
+]
